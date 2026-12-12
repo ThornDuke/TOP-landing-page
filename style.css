@@ -77,16 +77,18 @@ button {
 }
 
 .informations {
-  padding: 15px 250px;
+  padding: 30px 250px 90px;
 }
 
 .informations h1 {
   text-align: center;
+  margin-bottom: 50px;
 }
 
 .cards-container {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 30px;
 }
 
 .card {
@@ -105,4 +107,22 @@ button {
 
 .card p {
   text-align: center;
+}
+
+.quote {
+  background-color: #E5E7EB;
+  padding: 75px 250px;
+}
+
+.quote p {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 300;
+  font-style: italic;
+}
+.quote .sign {
+  text-align: right;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 27px;
 }
