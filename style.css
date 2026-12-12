@@ -2,6 +2,11 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
 html {
   font-family: Roboto;
 }
@@ -9,6 +14,7 @@ html {
 body {
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
 }
 
 .header {
@@ -51,12 +57,25 @@ ul :is(a, a:link, a:visited, a:hover, a:active) {
   justify-content: space-between;
   align-items: center;
   background-color: #1F2937;
-  padding: 15px 200px;
+  padding: 80px 200px;
 }
 
 .hero-description {
-  color: #F9FAF8;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
   width: 50%;
+}
+
+.hero-description .heading {
+  color: #F9FAF8;
+  font-size: 48px;
+  font-weight: 900;
+}
+
+.hero-description .text {
+  color: #E5E7EB;
+  font-size: 18px;
 }
 
 .hero-image {
@@ -74,14 +93,19 @@ button {
   color: white;
   font-weight: bold;
   padding: 5px 20px;
+  border-color: #F9FAF8;
+  max-width: 100px;
 }
 
 .informations {
   padding: 30px 250px 90px;
+  color: #1F2937;
 }
 
-.informations h1 {
+.informations .heading {
   text-align: center;
+  font-size: 36px;
+  font-weight: 900;
   margin-bottom: 50px;
 }
 
@@ -111,6 +135,7 @@ button {
 
 .quote {
   background-color: #E5E7EB;
+  color: #1F2937;
   padding: 75px 250px;
 }
 
@@ -125,4 +150,43 @@ button {
   font-weight: bold;
   font-style: normal;
   font-size: 27px;
+}
+
+.call-to-action {
+  display: flex;
+  flex-direction: center;
+  align-items: center;
+  padding: 75px 250px;
+}
+
+.call-to-action-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  background-color: #3882F6;
+  color: white;
+  flex: 1;
+}
+
+.left-stuff {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 50px;
+}
+
+.left-stuff .title {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1F2937;
+  color: #F9FAF8;
+  font-size: 12px;
+  height: 50px;
 }
