@@ -1,3 +1,108 @@
 /* Styles for the TOP Landing page */
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+  font-family: Roboto;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1F2937;
+  padding: 15px 200px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #F9FAF8;
+}
+
+.links {
+  text-align: left;
+}
+
+.links ul {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  list-style-type: none;
+}
+
+ul :is(a, a:link, a:visited, a:hover, a:active) {
+  text-decoration: none;
+  color: #E5E7EB;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1F2937;
+  padding: 15px 200px;
+}
+
+.hero-description {
+  color: #F9FAF8;
+  width: 50%;
+}
+
+.hero-image {
+  text-align: right;
+  width: 50%;
+}
+
+.hero-image img {
+  width: 300px;
+  height: auto;
+}
+
+button {
+  background-color: #3882F6;
+  color: white;
+  font-weight: bold;
+  padding: 5px 20px;
+}
+
+.informations {
+  padding: 15px 250px;
+}
+
+.informations h1 {
+  text-align: center;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.card img {
+  border: 3px solid #3882F6;
+  border-radius: 10%;
+  width: 150px;
+  height: 150px;
+}
+
+.card p {
+  text-align: center;
+}
